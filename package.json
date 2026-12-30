@@ -6,9 +6,9 @@
   "description": "Proyecto XQC: un ratón 3D con física que rueda sobre un queso gigante",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
+    "build": "vite build && node scripts/export-standalone.mjs",
     "preview": "vite preview --host 127.0.0.1",
-    "check": "node --check game.js && node --check logic.js",
+    "check": "node --check src/game.js && node --check src/logic.js && node --check vite.config.js && node --check scripts/export-standalone.mjs",
     "test": "node --test tests/game.test.js"
   },
   "dependencies": {
@@ -16,6 +16,7 @@
     "three": "^0.188.0"
   },
   "devDependencies": {
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
   }
 }

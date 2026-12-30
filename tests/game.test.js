@@ -6,7 +6,7 @@ import {
   isOutsidePlatform,
   nextHighScore,
   shouldCollect
-} from '../logic.js';
+} from '../src/logic.js';
 
 test('el movimiento diagonal se normaliza', () => {
   const direction = getMoveDirection({ forward: true, right: true });

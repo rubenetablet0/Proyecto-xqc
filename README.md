@@ -2,14 +2,22 @@
 
 **El ratón del queso 3D** es un juego con Three.js y física real con Cannon-es. El ratón rueda sobre un queso gigante con agujeros, salta, recoge cubos de queso y cae si se sale de la plataforma.
 
-## Ejecutar
+## Jugar sin servidor
+
+Abre directamente el **`index.html`** de la raíz con Chrome, Edge o Firefox. Ese archivo incluye el CSS, JavaScript, Three.js y la física; no necesita instalaciones ni una dirección local.
+
+## Desarrollo
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abre la dirección que muestra Vite en la terminal, normalmente `http://localhost:5173`.
+Para regenerar el `index.html` autocontenido:
+
+```bash
+npm run build
+```
 
 ## Controles
 
