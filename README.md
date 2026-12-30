@@ -1,30 +1,27 @@
 # Proyecto XQC
 
-**El ratón del queso** es un juego HTML5 en el que ruedas sobre un queso gigante, saltas agujeros y recoges virutas para sumar puntos.
-
-## Cómo jugar
-
-- Usa **← →** o **A D** para moverte.
-- Pulsa **Espacio**, **↑** o **W** para saltar.
-- Pulsa **P** o **Escape** para pausar.
-- En pantallas táctiles, usa los botones de la parte inferior.
-- Cada viruta vale 10 puntos. Tienes tres vidas y la velocidad aumenta con el tiempo.
+**El ratón del queso 3D** es un juego con Three.js y física real con Cannon-es. El ratón rueda sobre un queso gigante con agujeros, salta, recoge cubos de queso y cae si se sale de la plataforma.
 
 ## Ejecutar
 
-Abre `index.html` en un navegador o sirve la carpeta en local:
-
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Después visita `http://localhost:8000`.
+Abre la dirección que muestra Vite en la terminal, normalmente `http://localhost:5173`.
+
+## Controles
+
+- **WASD** o **flechas:** rodar en cuatro direcciones.
+- **Espacio:** saltar.
+- **P** o **Escape:** pausar.
+- En pantallas táctiles, usa los botones de movimiento y **Salto**.
 
 ## Verificación
-
-No hay dependencias externas. Con Node.js instalado:
 
 ```bash
 npm run check
 npm test
+npm run build
 ```
